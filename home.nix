@@ -146,7 +146,7 @@
       cargo
       dotnet-sdk_10
       bun
-      jdk
+      jdk25
       # Modding
       android-tools
     ]
