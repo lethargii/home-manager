@@ -137,6 +137,7 @@
       psmisc
       v4l-utils
       nixpkgs-review
+      bind.dnsutils
       # Interpreters and compilers
       python3
       gcc
