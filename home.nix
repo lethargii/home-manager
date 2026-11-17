@@ -73,6 +73,7 @@
       gnome-decoder
       video-downloader
       halftone
+      winboat
       networkmanagerapplet
       anyrun
       awww
