@@ -55,7 +55,7 @@
       baobab
       gnome-disk-utility
       vesktop
-      vscodium
+      vscode
       cambalache
       eyedropper
       onlyoffice-desktopeditors
@@ -74,6 +74,12 @@
       video-downloader
       halftone
       winboat
+      gimp
+      progress-tracker
+      gitte
+      switcheroo
+      kdePackages.kdenlive
+      pdfarranger
       networkmanagerapplet
       anyrun
       awww
@@ -139,6 +145,8 @@
       v4l-utils
       nixpkgs-review
       bind.dnsutils
+      rar
+      unrar-free
       # Interpreters and compilers
       python3
       gcc

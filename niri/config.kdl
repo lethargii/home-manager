@@ -53,6 +53,7 @@ workspace "1"
 workspace "2"
 workspace "3"
 workspace "4"
+workspace "5"
 
 window-rule {
   geometry-corner-radius 12
@@ -90,14 +91,14 @@ window-rule {
 
 window-rule {
   match app-id=r#"vesktop"#
-  open-on-workspace "3"
+  open-on-workspace "4"
   open-maximized true
   open-focused false
 }
 
 window-rule {
   match app-id=r#"Convey"#
-  open-on-workspace "4"
+  open-on-workspace "5"
   open-maximized true
 }
 
